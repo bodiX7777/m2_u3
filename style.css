@@ -1,0 +1,49 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 11px; /* Размер основного шрифта в <p></p>  */
+    background-color: #ffebc1; /* Цвет фона веб-страницы */
+    color: #000000; /* Цвет основного текста */ 
+}
+h1 {
+    color: #000000; /* Цвет заголовка */
+    font-size: 35px; /* Размер шрифта в пунктах */
+    font-family: Impact, sans-serif; /* Семейство шрифтов */
+}
+h2 {
+    color: #000000; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Arial, Monospace; /* Семейство шрифтов */
+    
+}
+p {
+    color: #000000; /* Цвет заголовка */
+    font-size: 20px; /* Размер шрифта в пунктах */
+    font-family: 'Comic Sans MS', 'Comic Sans'; /* Семейство шрифтов */
+}
+.leftimg {
+  float: left;
+  width: 300px;
+  margin-right: 15px;
+}
+.rightimg {
+  float: right;
+  width: 300px;
+  margin-right: 15px;
+}
+.clear {
+  clear: both;
+}
+ul {
+    font-size: 20px; /* Размер шрифта в пунктах */
+    font-family: 'Comic Sans MS', 'Comic Sans'; /* Семейство шрифтов */
+}
+img {
+      width:300px;
+      padding:1px;
+      border-style: thick;
+      border-radius: 10px;
+}
+a:hover {
+    color: red; /* Цвет ссылки при наведении */
+    font-size: 20px;
+}
